@@ -48,12 +48,6 @@
   <img src="https://raw.githubusercontent.com/sunowind/sunowind/output/top-langs.svg" height="155" alt="Sunowind most used languages" />
 </div>
 
-## 🐍 Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sunowind/sunowind/output/snake.svg" alt="Snake animation" />
-</p>
-
 ## 🤝 Connect
 
 <p align="left">
