@@ -44,7 +44,7 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-sunowinds-projects.vercel.app/api?username=sunowind&custom_title=Sunowind%27s%20Stats&hide_rank=true&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="155" alt="Sunowind GitHub stats" />
+  <img src="https://raw.githubusercontent.com/sunowind/sunowind/output/stats.svg" height="155" alt="Sunowind GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=sunowind&theme=dracula&hide_border=false" height="155" alt="Sunowind GitHub streak" />
 </div>
 
