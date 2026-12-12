@@ -45,7 +45,7 @@
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sunowind/sunowind/output/stats.svg" height="155" alt="Sunowind GitHub stats" />
-  <img src="https://streak-stats.demolab.com/?user=sunowind&theme=dracula&hide_border=false" height="155" alt="Sunowind GitHub streak" />
+  <img src="https://raw.githubusercontent.com/sunowind/sunowind/output/top-langs.svg" height="155" alt="Sunowind most used languages" />
 </div>
 
 ## 🐍 Activity
