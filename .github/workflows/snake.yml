@@ -36,6 +36,16 @@ jobs:
           token: ${{ secrets.STATS_TOKEN }}
           fail_on_error: true
 
+      - name: Generate top languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          core_version: "2.3.1"
+          options: username=sunowind&layout=compact&langs_count=6&theme=dracula
+          path: dist/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: true
+
       - name: Generate snake
         uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
@@ -52,8 +62,9 @@ jobs:
         run: |
           test -s ../dist/snake.svg
           grep -q 'Total Commits' ../dist/stats.svg
-          cp ../dist/{stats,snake}.svg .
-          git add stats.svg snake.svg
+          grep -q "Most Used Languages" ../dist/top-langs.svg
+          cp ../dist/{stats,top-langs,snake}.svg .
+          git add stats.svg top-langs.svg snake.svg
           if git diff --cached --quiet; then
             exit 0
           fi
