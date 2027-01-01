@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Sunowind&#39;s Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 1, Total Commits  : 1740, Total PRs: 34, Total Issues: 73, Contributed to (last year): 2</desc>
+        <desc id="descId">Total Stars Earned: 1, Total Commits  : 1726, Total PRs: 34, Total Issues: 49, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 175.05508006099325;
+        stroke-dashoffset: 177.79328566661644;
       }
     }
   
@@ -203,7 +203,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >73</text>
+      >49</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >2</text>
+      >3</text>
     </g>
   </g>
     </svg>
